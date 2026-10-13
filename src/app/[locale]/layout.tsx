@@ -9,6 +9,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { MotionProvider } from "@/components/providers/MotionProvider";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { WhatsAppButton } from "@/components/common/WhatsAppButton";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -28,11 +29,15 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
   const { locale } = await params;
   const baseUrl = "https://www.pranajayatech.online";
 
-  const isId = locale === 'id';
+  const isId = locale === "id";
 
   const title = isId
     ? "PranajayaTech | Software House & Jasa Pembuatan Website B2B/B2C"
@@ -43,8 +48,29 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     : "PranajayaTech is a premium software agency based in Indonesia. We build custom web applications, consumer e-commerce platforms, and ship production-ready premium SaaS boilerplates in weeks.";
 
   const keywords = isId
-    ? ["Software House Sumedang", "Jasa Pembuatan Website", "Jasa Pembuatan Aplikasi Bisnis", "Sistem Kasir Otomatis", "Digitalisasi UMKM", "Web Developer Indonesia", "E-Commerce Development", "B2C Applications", "Toko Online", "Retail Tech"]
-    : ["Premium SaaS Boilerplate", "Next.js SaaS Template", "Custom Web Development Indonesia", "B2B Software Agency", "High-Availability Cloud Native", "E-Commerce Development", "B2C Applications", "Toko Online", "Retail Tech"];
+    ? [
+        "Software House Sumedang",
+        "Jasa Pembuatan Website",
+        "Jasa Pembuatan Aplikasi Bisnis",
+        "Sistem Kasir Otomatis",
+        "Digitalisasi UMKM",
+        "Web Developer Indonesia",
+        "E-Commerce Development",
+        "B2C Applications",
+        "Toko Online",
+        "Retail Tech",
+      ]
+    : [
+        "Premium SaaS Boilerplate",
+        "Next.js SaaS Template",
+        "Custom Web Development Indonesia",
+        "B2B Software Agency",
+        "High-Availability Cloud Native",
+        "E-Commerce Development",
+        "B2C Applications",
+        "Toko Online",
+        "Retail Tech",
+      ];
 
   return {
     title,
@@ -54,8 +80,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     alternates: {
       canonical: `/${locale}`,
       languages: {
-        'en': '/en',
-        'id': '/id',
+        en: "/en",
+        id: "/id",
       },
     },
     openGraph: {
@@ -102,10 +128,9 @@ export default async function RootLayout({
     >
       <body className="min-h-full flex flex-col font-sans bg-background text-foreground antialiased">
         <NextIntlClientProvider messages={messages}>
-          <MotionProvider>
-            {children}
-          </MotionProvider>
+          <MotionProvider>{children}</MotionProvider>
         </NextIntlClientProvider>
+        <WhatsAppButton />
         <Analytics />
         <SpeedInsights />
         <JsonLd />

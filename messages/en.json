@@ -17,12 +17,16 @@
     "headline": "We ship production-ready SaaS in weeks, not months.",
     "subheadline": "Stop wasting time on infrastructure. We build high-availability, cloud-native applications with elegant interfaces so you can focus on your business.",
     "cta_primary": "Book a Consultation",
-    "cta_secondary": "View Portfolio"
+    "cta_secondary": "View Portfolio",
+    "trust_award": "1st Prize Awarded Civil Innovation (EMR)",
+    "trust_perf": "100% Core Web Vitals & Zero Lag",
+    "trust_stack": "Next.js App Router & Cloud-Native",
+    "trust_clients": "4+ Live Production Systems"
   },
   "Portfolio": {
     "title": "The Proof of Concept",
     "subtitle": "Discover the premium products built and engineered by our experts.",
-    
+
     "lumestack_title": "LumeStack SaaS Boilerplate",
     "lumestack_description": "Premium Full-Stack Boilerplate with Next.js, Clerk Auth, and Prisma.",
     "lumestack_problem": "The Problem: Founders waste weeks configuring complex authentication and infrastructure.",
@@ -30,7 +34,7 @@
     "lumestack_results": "The Results: Rapid SaaS deployment reducing go-to-market time by 80%.",
     "lumestack_cta": "View Live Demo",
     "lumestack_link": "https://lume-stack-final.vercel.app/",
-    
+
     "predator_title": "Whale Predator Tracker",
     "predator_description": "Institutional-grade real-time market analytics and asset monitoring platform.",
     "predator_problem": "The Problem: Retail traders lack the tooling to monitor large, market-moving transactions.",
@@ -53,7 +57,15 @@
     "kkf_arch": "The Architecture: Custom headless e-commerce engine optimized for conversions.",
     "kkf_results": "The Results: A seamless shopping experience with blazingly fast load times.",
     "kkf_cta": "View Storefront",
-    "kkf_link": "https://kkf-label.vercel.app/"
+    "kkf_link": "https://kkf-label.vercel.app/",
+
+    "pjtechumkm_title": "PJTech Kasir UMKM",
+    "pjtechumkm_description": "Multi-Vertical SME POS & Micro-ERP SaaS Platform (Retail, F&B, Services, Rental).",
+    "pjtechumkm_problem": "The Problem: Legacy POS software is rigid, costly, and fragmented across different SME verticals.",
+    "pjtechumkm_arch": "The Architecture: Next.js App Router, Neon Serverless PostgreSQL, Prisma ORM, and Web Bluetooth Thermal POS.",
+    "pjtechumkm_results": "The Results: Fully automated operations featuring Kitchen Display System and realtime WhatsApp tracking.",
+    "pjtechumkm_cta": "Launch SaaS App",
+    "pjtechumkm_link": "https://www.pjtechumkm.com/"
   },
   "Products": {
     "badge": "PJTech Business Products",
@@ -171,5 +183,11 @@
     "step4_desc": "Private staging tests with stakeholders.",
     "step5_title": "Go Live & Final Payment",
     "step5_desc": "The system is ready for production use!"
+  },
+  "Footer": {
+    "description": "Empowering businesses through cutting-edge technology. We build modern, scalable, and beautiful digital solutions.",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
   }
 }

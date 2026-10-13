@@ -17,7 +17,11 @@
     "headline": "Kami membangun SaaS siap produksi dalam hitungan minggu, bukan bulan.",
     "subheadline": "Berhentilah membuang waktu untuk infrastruktur. Kami membangun aplikasi cloud-native dengan ketersediaan tinggi dan antarmuka elegan, agar Anda dapat fokus pada bisnis.",
     "cta_primary": "Jadwalkan Konsultasi",
-    "cta_secondary": "Lihat Portofolio"
+    "cta_secondary": "Lihat Portofolio",
+    "trust_award": "Juara 1 ASN Berprestasi (Sistem RME)",
+    "trust_perf": "100% Core Web Vitals & Zero Lag",
+    "trust_stack": "Next.js App Router & Cloud-Native",
+    "trust_clients": "4+ Live Production Systems"
   },
   "Portfolio": {
     "title": "Pembuktian Konsep",
@@ -49,7 +53,14 @@
     "kkf_arch": "Arsitektur: Mesin e-commerce kustom tanpa kepala (headless) yang dioptimalkan untuk konversi.",
     "kkf_results": "Hasil: Pengalaman berbelanja yang mulus dengan waktu pemuatan yang sangat cepat.",
     "kkf_cta": "Lihat Toko",
-    "kkf_link": "https://kkf-label.vercel.app/"
+    "kkf_link": "https://kkf-label.vercel.app/",
+    "pjtechumkm_title": "PJTech Kasir UMKM",
+    "pjtechumkm_description": "Platform SaaS POS & ERP Mikro Multi-Vertikal (Retail, F&B, Jasa, Rental).",
+    "pjtechumkm_problem": "Masalah: Sistem POS konvensional mahal, kaku, dan sulit mengintegrasikan multi-vertikal bisnis UMKM.",
+    "pjtechumkm_arch": "Arsitektur: Next.js App Router, PostgreSQL Neon Serverless, Prisma ORM, dan Web Bluetooth Thermal POS.",
+    "pjtechumkm_results": "Hasil: Operasional otomatis dengan Kitchen Display System & tracking WhatsApp realtime.",
+    "pjtechumkm_cta": "Buka Aplikasi SaaS",
+    "pjtechumkm_link": "https://www.pjtechumkm.com/"
   },
   "Products": {
     "badge": "Produk Bisnis PJTech",
@@ -167,5 +178,11 @@
     "step4_desc": "Testing terlebih dahulu secara private dengan konsumen.",
     "step5_title": "Go Live Dan Pelunasan",
     "step5_desc": "Sistem selesai dan siap digunakan!"
+  },
+  "Footer": {
+    "description": "Memberdayakan bisnis melalui teknologi modern. Kami membangun solusi digital yang tangguh, terukur, dan elegan.",
+    "rights": "Semua hak cipta dilindungi.",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Ketentuan Layanan"
   }
 }

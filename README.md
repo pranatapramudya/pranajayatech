@@ -22,7 +22,20 @@ Proyek ini dibangun menggunakan teknologi mutakhir berikut:
 
 ## Changelog / Release Notes
 
-### v26.0 - Advanced UI/UX, Pagination, & Workflow Integration
+### v28.1 - Aesthetic Trust System & Instant WhatsApp Lead Conversion
+
+- **Trust & Social Proof Bar (Hero):** Menambahkan 4 badge kredibilitas di bawah CTA Hero (*Juara 1 ASN Berprestasi RME*, *100% Core Web Vitals Guaranteed*, *Next.js Cloud-Native Architecture*, dan *4+ Live Production Systems*) untuk memberikan validasi instan kepada calon klien.
+- **Interactive Browser Mockup Chrome (Portfolio):** Menyematkan styling browser frame macOS (three control dots merah-kuning-hijau + status pill neon *"Production Ready"*) pada kartu proyek `pjtechumkm.com` dan showcase lainnya agar produk langsung terlihat nyata dan bukan sekadar konsep.
+- **Floating WhatsApp Business Direct CTA:** Mengintegrasikan widget WhatsApp mengambang (`https://wa.me/6285723256427`) dengan pre-filled message dinamis (Bahasa Indonesia & Inggris), radar pulse animation, serta tooltip interaktif yang ramah bagi calon leads tanpa membebani performa halaman.
+
+### v28.0 - SaaS Flagship (pjtechumkm.com) & Next.js Strict Codebase Hardening
+
+- **Proof of Work (Portfolio Showcase):** Menambahkan produk SaaS flagship **PJTech Kasir UMKM** (`https://www.pjtechumkm.com/`) ke dalam seksi utama Portfolio lengkap dengan metadata, kartu showcase dengan icon store neon emerald, dan CTA interaktif.
+- **Bilingual Content (i18n):** Menyempurnakan deskripsi arsitektur, problem-statement, dan hasil implementasi (Kitchen Display System & WhatsApp tracking) di kamus `id.json` dan `en.json`.
+- **Strict Linting & Type Safety:** Menghapus seluruh error `@typescript-eslint/no-explicit-any` pada Server Actions (`submit-lead.ts`) dan form handler (`Booking.tsx`), digantikan dengan type-safe error narrowing (`unknown` + `instanceof Error`).
+- **Hook SSR Synchronization:** Memperbaiki peringatan `react-hooks/set-state-in-effect` pada hook `use-mobile.ts` dengan lazy initial state evaluation untuk menghindari cascading re-render.
+- **React 19 Concurrent Migration:** Membersihkan state redundan `isLoading` pada form kontak dan mempercayakan status loading murni ke React 19 `useTransition` (`isPending`).
+- **Zero ESLint/TypeScript Warnings:** Memastikan command `npm run lint` dan `npm run build` berhasil 100% tanpa error maupun peringatan.
 
 - **Portfolio Layout & UX:** Mengubah grid portofolio menjadi responsif (1 kolom di Mobile untuk keterbacaan teks maksimal, 2 kolom di Desktop).
 - **Classic Numeric Pagination:** Mengimplementasikan fitur paginasi angka (*Client-Side Slicing* dengan `useState`) pada seksi Portofolio untuk menjaga UX dan memastikan skor Lighthouse TBT tetap 100/100 tanpa membebani load awal.

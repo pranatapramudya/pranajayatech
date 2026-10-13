@@ -1,5 +1,6 @@
-import Link from "next/link";
-import { Mail, ExternalLink } from "lucide-react";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/routing";
+import { Mail } from "lucide-react";
 
 const YoutubeIcon = ({ className }: { className?: string }) => (
   <svg
@@ -61,20 +62,20 @@ const FacebookIcon = ({ className }: { className?: string }) => (
 );
 
 export function Footer() {
+  const t = useTranslations("Footer");
   const currentYear = new Date().getFullYear();
 
   return (
     <footer className="w-full border-t border-white/10 bg-background/50 backdrop-blur-md">
       <div className="mx-auto max-w-7xl px-6 py-12 md:py-16">
         <div className="grid grid-cols-1 gap-12">
-          
           {/* Brand & Description */}
           <div className="space-y-4 max-w-2xl">
             <h3 className="text-xl font-bold bg-gradient-to-r from-white to-white/70 bg-clip-text text-transparent">
               PranajayaTech
             </h3>
-            <p className="text-slate-400 max-w-xs text-sm leading-relaxed">
-              Empowering businesses through cutting-edge technology. We build modern, scalable, and beautiful digital solutions.
+            <p className="text-slate-400 max-w-md text-sm leading-relaxed">
+              {t("description")}
             </p>
             <div className="flex items-center space-x-4 pt-2">
               <a
@@ -122,20 +123,24 @@ export function Footer() {
               </a>
             </div>
           </div>
-
-
         </div>
-        
+
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-slate-500">
-            &copy; {currentYear} PranajayaTech. All rights reserved.
+            &copy; {currentYear} PranajayaTech. {t("rights")}
           </p>
           <div className="flex gap-4">
-            <Link href="/privacy" className="text-xs text-slate-500 hover:text-white transition-colors">
-              Privacy Policy
+            <Link
+              href="/privacy"
+              className="text-xs text-slate-500 hover:text-white transition-colors"
+            >
+              {t("privacy")}
             </Link>
-            <Link href="/terms" className="text-xs text-slate-500 hover:text-white transition-colors">
-              Terms of Service
+            <Link
+              href="/terms"
+              className="text-xs text-slate-500 hover:text-white transition-colors"
+            >
+              {t("terms")}
             </Link>
           </div>
         </div>
