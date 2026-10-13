@@ -60,7 +60,7 @@
     "kkf_link": "https://kkf-label.vercel.app/",
 
     "pjtechumkm_title": "PJTech Kasir UMKM",
-    "pjtechumkm_description": "Multi-Vertical SME POS & Micro-ERP SaaS Platform (Retail, F&B, Services, Rental).",
+    "pjtechumkm_description": "Multi-Vertical SME POS & Micro-ERP SaaS Platform (Retail, F&B, Services, Rental, Property/Rooms, and Equipment Rental).",
     "pjtechumkm_problem": "The Problem: Legacy POS software is rigid, costly, and fragmented across different SME verticals.",
     "pjtechumkm_arch": "The Architecture: Next.js App Router, Neon Serverless PostgreSQL, Prisma ORM, and Web Bluetooth Thermal POS.",
     "pjtechumkm_results": "The Results: Fully automated operations featuring Kitchen Display System and realtime WhatsApp tracking.",
@@ -110,6 +110,26 @@
           "0": "Fleet Booking Calendar",
           "1": "Deposit Management",
           "2": "Return Tracking"
+        },
+        "status": "Template Ready"
+      },
+      "property": {
+        "title": "Property & Boarding Units",
+        "description": "Management system for apartments, boarding rooms, and commercial properties. Track lease status, utility bills, and payment due dates.",
+        "features": {
+          "0": "Room & Unit Management",
+          "1": "Automated Billing & Reminders",
+          "2": "Deposit & Lease Contracts"
+        },
+        "status": "Template Ready"
+      },
+      "equipment": {
+        "title": "Equipment & Goods Rental",
+        "description": "Comprehensive rental platform for heavy machinery, cameras, event sound systems, and tools with physical condition inspection checklists.",
+        "features": {
+          "0": "Item Condition Checklist",
+          "1": "Booking Schedule & Duration",
+          "2": "Automatic Late Return Fines"
         },
         "status": "Template Ready"
       }

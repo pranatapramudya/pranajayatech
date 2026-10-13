@@ -2,7 +2,15 @@
 
 import { useTranslations } from "next-intl";
 import { motion, Variants } from "framer-motion";
-import { Coffee, Store, Wrench, Car, ArrowRight } from "lucide-react";
+import {
+  Coffee,
+  Store,
+  Wrench,
+  Car,
+  Building2,
+  Package,
+  ArrowRight,
+} from "lucide-react";
 
 const products = [
   {
@@ -70,6 +78,40 @@ const products = [
     color: "from-purple-500/20 to-purple-500/0",
     border: "border-purple-500/30",
     glow: "group-hover:shadow-[0_0_30px_rgba(168,85,247,0.15)]",
+    demoLink: "https://www.pjtechumkm.com/",
+    status: "Template Ready",
+  },
+  {
+    id: "property",
+    title: "Properti & Kos/Kontrakan",
+    description:
+      "Sistem kelola unit kos, kontrakan, dan properti komersial. Pantau status sewa, tagihan listrik/air, dan jatuh tempo otomatis.",
+    icon: <Building2 className="w-6 h-6 text-cyan-400" />,
+    features: [
+      "Manajemen Kamar & Unit",
+      "Pengingat Tagihan & Sewa",
+      "Pencatatan Deposit & Kontrak",
+    ],
+    color: "from-cyan-500/20 to-cyan-500/0",
+    border: "border-cyan-500/30",
+    glow: "group-hover:shadow-[0_0_30px_rgba(6,182,212,0.15)]",
+    demoLink: "https://www.pjtechumkm.com/",
+    status: "Template Ready",
+  },
+  {
+    id: "equipment",
+    title: "Sewa Alat & Barang",
+    description:
+      "Platform manajemen sewa alat berat, kamera/tenda, sound system, dan perlengkapan pesta dengan checklist kondisi barang.",
+    icon: <Package className="w-6 h-6 text-amber-400" />,
+    features: [
+      "Checklist Kondisi Fisik",
+      "Jadwal Booking & Durasi Sewa",
+      "Denda Keterlambatan Otomatis",
+    ],
+    color: "from-amber-500/20 to-amber-500/0",
+    border: "border-amber-500/30",
+    glow: "group-hover:shadow-[0_0_30px_rgba(245,158,11,0.15)]",
     demoLink: "https://www.pjtechumkm.com/",
     status: "Template Ready",
   },

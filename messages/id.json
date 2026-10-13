@@ -55,7 +55,7 @@
     "kkf_cta": "Lihat Toko",
     "kkf_link": "https://kkf-label.vercel.app/",
     "pjtechumkm_title": "PJTech Kasir UMKM",
-    "pjtechumkm_description": "Platform SaaS POS & ERP Mikro Multi-Vertikal (Retail, F&B, Jasa, Rental).",
+    "pjtechumkm_description": "Platform SaaS POS & ERP Mikro Multi-Vertikal (Retail, F&B, Jasa, Rental, Properti/Kos, dan Sewa Alat/Barang).",
     "pjtechumkm_problem": "Masalah: Sistem POS konvensional mahal, kaku, dan sulit mengintegrasikan multi-vertikal bisnis UMKM.",
     "pjtechumkm_arch": "Arsitektur: Next.js App Router, PostgreSQL Neon Serverless, Prisma ORM, dan Web Bluetooth Thermal POS.",
     "pjtechumkm_results": "Hasil: Operasional otomatis dengan Kitchen Display System & tracking WhatsApp realtime.",
@@ -105,6 +105,26 @@
           "0": "Kalender Booking Armada",
           "1": "Manajemen Deposit",
           "2": "Tracking Pengembalian"
+        },
+        "status": "Template Ready"
+      },
+      "property": {
+        "title": "Properti & Kos/Kontrakan",
+        "description": "Sistem kelola unit kos, kontrakan, dan properti komersial. Pantau status sewa, tagihan listrik/air, dan jatuh tempo otomatis.",
+        "features": {
+          "0": "Manajemen Kamar & Unit",
+          "1": "Pengingat Tagihan & Sewa",
+          "2": "Pencatatan Deposit & Kontrak"
+        },
+        "status": "Template Ready"
+      },
+      "equipment": {
+        "title": "Sewa Alat & Barang",
+        "description": "Platform manajemen sewa alat berat, kamera/tenda, sound system, dan perlengkapan pesta dengan checklist kondisi barang.",
+        "features": {
+          "0": "Checklist Kondisi Fisik",
+          "1": "Jadwal Booking & Durasi Sewa",
+          "2": "Denda Keterlambatan Otomatis"
         },
         "status": "Template Ready"
       }

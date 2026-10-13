@@ -19,7 +19,7 @@ Pranajaya Tech adalah agensi rekayasa perangkat lunak dan software house modern 
 
 ## Notable Case Studies & Track Record
 - **Sadulur Care**: Sistem Rekam Medis Elektronik (RME) dan telemonitoring pasien pasca rawat. Meraih penghargaan **Juara 1 ASN Berprestasi** tingkat faskes/klinik.
-- **PJTech Kasir UMKM (pjtechumkm.com)**: SaaS POS multi-vertikal (Retail, F&B dengan Kitchen Display System gratis, Jasa/Servis dengan tracking antrian WhatsApp, Rental dengan kalender booking).
+- **PJTech Kasir UMKM (pjtechumkm.com)**: SaaS POS multi-vertikal (Retail, F&B dengan Kitchen Display System gratis, Jasa/Servis dengan tracking antrian WhatsApp, Rental mobil/motor, Properti/Kos, dan Sewa Alat/Barang).
 - **Predator Tracker**: Dashboard pemantauan smart-money dan pergerakan transaksi paus kripto (on-chain whale tracking) secara realtime berbasis Helius Enhanced Webhook.
 - **Purnama Gym**: Sistem manajemen keanggotaan (membership), presensi barcode, dan keuangan pusat kebugaran/gym.
 - **KKF Label**: Platform e-commerce dan generator pencetakan barcode label thermal custom untuk industri ritel & konveksi.
