@@ -148,7 +148,10 @@ export default function Products() {
       id="products"
     >
       {/* Background Elements */}
-      <div className="absolute inset-0 z-0 pointer-events-none">
+      <div
+        className="absolute inset-0 z-0 pointer-events-none"
+        aria-hidden="true"
+      >
         <div className="absolute top-1/4 -left-64 w-[500px] h-[500px] bg-blue-500/10 rounded-full blur-[120px] mix-blend-screen" />
         <div className="absolute bottom-1/4 -right-64 w-[500px] h-[500px] bg-emerald-500/10 rounded-full blur-[120px] mix-blend-screen" />
       </div>
@@ -160,7 +163,7 @@ export default function Products() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800/50 border border-slate-700/50 text-slate-300 text-sm font-medium mb-6"
+            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800/80 border border-slate-700 text-slate-200 text-sm font-medium mb-6"
           >
             {t("badge")}
           </motion.div>
@@ -170,7 +173,7 @@ export default function Products() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-3xl md:text-5xl font-bold bg-gradient-to-r from-white via-white/90 to-slate-400 bg-clip-text text-transparent mb-6 leading-tight"
+            className="text-3xl md:text-5xl font-bold bg-gradient-to-r from-white via-slate-100 to-slate-300 bg-clip-text text-transparent mb-6 leading-tight"
           >
             {t("title1")} <br className="hidden md:block" />
             {t("title2")}
@@ -181,7 +184,7 @@ export default function Products() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-slate-400 text-lg md:text-xl leading-relaxed"
+            className="text-slate-300 text-lg md:text-xl leading-relaxed"
           >
             {t("description")}
           </motion.p>
@@ -208,14 +211,18 @@ export default function Products() {
                 <div className="flex items-start justify-between mb-6">
                   <div
                     className={`p-3 rounded-xl bg-slate-800 border ${product.border} shadow-lg`}
+                    aria-hidden="true"
                   >
                     {product.icon}
                   </div>
                   {product.status === "Live Demo" && (
-                    <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 px-2.5 py-1 text-xs font-semibold text-emerald-400 ring-1 ring-inset ring-emerald-500/20">
-                      <span className="relative flex h-2 w-2">
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-2.5 py-1 text-xs font-semibold text-emerald-300 ring-1 ring-inset ring-emerald-400/30">
+                      <span
+                        className="relative flex h-2 w-2"
+                        aria-hidden="true"
+                      >
                         <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                        <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                        <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
                       </span>
                       {t(
                         `items.${product.id}.status` as Parameters<typeof t>[0],
@@ -228,7 +235,7 @@ export default function Products() {
                   {t(`items.${product.id}.title` as Parameters<typeof t>[0])}
                 </h3>
 
-                <p className="text-slate-400 text-sm leading-relaxed mb-6">
+                <p className="text-slate-300 text-sm leading-relaxed mb-6">
                   {t(
                     `items.${product.id}.description` as Parameters<
                       typeof t
@@ -240,9 +247,12 @@ export default function Products() {
                   {product.features.map((_, idx) => (
                     <div
                       key={idx}
-                      className="flex items-center gap-2 text-sm text-slate-300"
+                      className="flex items-center gap-2 text-sm text-slate-200"
                     >
-                      <div className="h-1.5 w-1.5 rounded-full bg-slate-600" />
+                      <div
+                        className="h-1.5 w-1.5 rounded-full bg-slate-400"
+                        aria-hidden="true"
+                      />
                       {t(
                         `items.${product.id}.features.${idx}` as Parameters<
                           typeof t
@@ -256,12 +266,14 @@ export default function Products() {
                   href={product.demoLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-sm font-medium text-white group/btn"
+                  aria-label={`${t("view_template")} - ${t(`items.${product.id}.title` as Parameters<typeof t>[0])}`}
+                  className="inline-flex items-center gap-2 py-1 text-sm font-medium text-slate-100 hover:text-white group/btn transition-colors"
                 >
-                  <span className="bg-gradient-to-r from-white to-white/70 bg-clip-text text-transparent group-hover/btn:to-white transition-all">
-                    {t("view_template")}
-                  </span>
-                  <ArrowRight className="w-4 h-4 text-slate-400 group-hover/btn:text-white group-hover/btn:translate-x-1 transition-all" />
+                  <span>{t("view_template")}</span>
+                  <ArrowRight
+                    className="w-4 h-4 text-slate-300 group-hover/btn:text-white group-hover/btn:translate-x-1 transition-all"
+                    aria-hidden="true"
+                  />
                 </a>
               </div>
             </motion.div>

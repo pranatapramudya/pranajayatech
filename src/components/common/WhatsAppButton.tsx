@@ -36,11 +36,17 @@ export function WhatsAppButton() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat WhatsApp Pranajaya Tech"
-        className="relative flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] text-white shadow-xl shadow-emerald-950/40 hover:shadow-emerald-500/30 hover:scale-105 active:scale-95 transition-all duration-300 transform-gpu"
+        className="relative flex items-center justify-center w-14 h-14 rounded-full bg-[#15803D] hover:bg-[#166534] text-white shadow-xl shadow-emerald-950/40 hover:shadow-emerald-500/30 hover:scale-105 active:scale-95 transition-all duration-300 transform-gpu"
       >
-        <MessageCircle className="w-7 h-7 fill-white/20 stroke-white" />
+        <MessageCircle
+          className="w-7 h-7 fill-white/20 stroke-white"
+          aria-hidden="true"
+        />
         {/* Pulse ring animation */}
-        <span className="absolute inset-0 rounded-full bg-[#25D366] opacity-30 animate-ping -z-10" />
+        <span
+          className="absolute inset-0 rounded-full bg-[#15803D] opacity-30 animate-ping -z-10"
+          aria-hidden="true"
+        />
       </a>
     </aside>
   );

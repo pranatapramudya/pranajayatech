@@ -61,32 +61,42 @@ export default function Booking() {
       style={{ contain: "paint layout" }}
     >
       {/* Background Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-3xl hidden md:block pointer-events-none transform-gpu"></div>
+      <div
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-3xl hidden md:block pointer-events-none transform-gpu"
+        aria-hidden="true"
+      ></div>
 
       <div className="container mx-auto px-4 sm:px-8 relative z-10">
         <div className="mx-auto max-w-2xl text-center mb-16">
           <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
             {t("title")}
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground">{t("subtitle")}</p>
+          <p className="mt-4 text-lg text-slate-300">{t("subtitle")}</p>
         </div>
 
         <div className="max-w-4xl mx-auto relative overflow-hidden">
           {success && (
-            <div className="absolute inset-0 bg-slate-900/95 md:backdrop-blur-md z-20 flex flex-col items-center justify-center text-center p-8">
-              <div className="w-20 h-20 bg-blue-500/10 rounded-full flex items-center justify-center mb-6">
-                <CheckCircle2 className="w-10 h-10 text-blue-500" />
+            <div
+              className="absolute inset-0 bg-slate-900/95 md:backdrop-blur-md z-20 flex flex-col items-center justify-center text-center p-8"
+              role="status"
+            >
+              <div
+                className="w-20 h-20 bg-blue-500/10 rounded-full flex items-center justify-center mb-6"
+                aria-hidden="true"
+              >
+                <CheckCircle2 className="w-10 h-10 text-blue-400" />
               </div>
               <h3 className="text-2xl font-bold text-white mb-2">
                 Request Received!
               </h3>
-              <p className="text-slate-300 max-w-md">
+              <p className="text-slate-200 max-w-md">
                 Thank you for reaching out. Our team will review your project
                 details and contact you within 24 hours.
               </p>
               <button
+                type="button"
                 onClick={() => setSuccess(false)}
-                className="mt-8 text-blue-500 hover:text-blue-400 font-medium transition-colors"
+                className="mt-8 text-blue-400 hover:text-blue-300 font-medium transition-colors"
               >
                 Submit another request
               </button>
@@ -95,7 +105,10 @@ export default function Booking() {
 
           <form onSubmit={handleSubmit} className="space-y-6">
             {error && (
-              <div className="bg-red-500/10 border border-red-500/50 text-red-500 rounded-xl p-4 text-sm font-medium">
+              <div
+                role="alert"
+                className="bg-red-500/15 border border-red-400/50 text-red-300 rounded-xl p-4 text-sm font-medium"
+              >
                 {error}
               </div>
             )}
@@ -112,7 +125,7 @@ export default function Booking() {
                   id="name"
                   name="name"
                   placeholder={t("namePlaceholder")}
-                  className="w-full bg-slate-950/50 border border-slate-800 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:border-blue-500/50 focus:ring-1 focus:ring-blue-500/50 transition-all"
+                  className="w-full bg-slate-950/60 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:border-blue-400 focus:ring-1 focus:ring-blue-400 transition-all"
                   required
                 />
               </div>
@@ -128,7 +141,7 @@ export default function Booking() {
                   id="company"
                   name="company"
                   placeholder={t("companyPlaceholder")}
-                  className="w-full bg-slate-950/50 border border-slate-800 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:border-blue-500/50 focus:ring-1 focus:ring-blue-500/50 transition-all"
+                  className="w-full bg-slate-950/60 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:border-blue-400 focus:ring-1 focus:ring-blue-400 transition-all"
                 />
               </div>
             </div>
@@ -146,7 +159,7 @@ export default function Booking() {
                   id="phone"
                   name="phone"
                   placeholder={t("phonePlaceholder")}
-                  className="w-full bg-slate-950/50 border border-slate-800 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:border-blue-500/50 focus:ring-1 focus:ring-blue-500/50 transition-all"
+                  className="w-full bg-slate-950/60 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:border-blue-400 focus:ring-1 focus:ring-blue-400 transition-all"
                 />
               </div>
               <div>
@@ -161,7 +174,7 @@ export default function Booking() {
                   id="email"
                   name="email"
                   placeholder={t("emailPlaceholder")}
-                  className="w-full bg-slate-950/50 border border-slate-800 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:border-blue-500/50 focus:ring-1 focus:ring-blue-500/50 transition-all"
+                  className="w-full bg-slate-950/60 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:border-blue-400 focus:ring-1 focus:ring-blue-400 transition-all"
                   required
                 />
               </div>
@@ -179,7 +192,7 @@ export default function Booking() {
                 name="projectDetails"
                 rows={4}
                 placeholder={t("messagePlaceholder")}
-                className="w-full bg-slate-950/50 border border-slate-800 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:border-blue-500/50 focus:ring-1 focus:ring-blue-500/50 transition-all resize-y"
+                className="w-full bg-slate-950/60 border border-slate-700 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:border-blue-400 focus:ring-1 focus:ring-blue-400 transition-all resize-y"
                 required
               ></textarea>
             </div>
@@ -192,7 +205,10 @@ export default function Booking() {
                   onSuccess={setToken}
                 />
               ) : (
-                <div className="text-amber-500 bg-amber-500/10 border border-amber-500/50 p-4 rounded-xl text-sm">
+                <div
+                  role="status"
+                  className="text-amber-300 bg-amber-500/15 border border-amber-400/50 p-4 rounded-xl text-sm"
+                >
                   Turnstile security key is missing. Form submission disabled.
                 </div>
               )}
@@ -208,7 +224,8 @@ export default function Booking() {
                 t("processing")
               ) : (
                 <>
-                  {t("sendButton")} <ArrowUpRight className="w-5 h-5" />
+                  {t("sendButton")}{" "}
+                  <ArrowUpRight className="w-5 h-5" aria-hidden="true" />
                 </>
               )}
             </button>

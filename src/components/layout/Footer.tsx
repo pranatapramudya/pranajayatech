@@ -4,6 +4,7 @@ import { Mail } from "lucide-react";
 
 const YoutubeIcon = ({ className }: { className?: string }) => (
   <svg
+    aria-hidden="true"
     viewBox="0 0 24 24"
     fill="none"
     stroke="currentColor"
@@ -20,6 +21,7 @@ const YoutubeIcon = ({ className }: { className?: string }) => (
 
 const TikTokIcon = ({ className }: { className?: string }) => (
   <svg
+    aria-hidden="true"
     viewBox="0 0 24 24"
     fill="currentColor"
     className={className}
@@ -31,6 +33,7 @@ const TikTokIcon = ({ className }: { className?: string }) => (
 
 const InstagramIcon = ({ className }: { className?: string }) => (
   <svg
+    aria-hidden="true"
     viewBox="0 0 24 24"
     fill="none"
     stroke="currentColor"
@@ -48,6 +51,7 @@ const InstagramIcon = ({ className }: { className?: string }) => (
 
 const FacebookIcon = ({ className }: { className?: string }) => (
   <svg
+    aria-hidden="true"
     viewBox="0 0 24 24"
     fill="none"
     stroke="currentColor"
@@ -71,26 +75,24 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-12">
           {/* Brand & Description */}
           <div className="space-y-4 max-w-2xl">
-            <h3 className="text-xl font-bold bg-gradient-to-r from-white to-white/70 bg-clip-text text-transparent">
-              PranajayaTech
-            </h3>
-            <p className="text-slate-400 max-w-md text-sm leading-relaxed">
+            <p className="text-xl font-bold text-white">PranajayaTech</p>
+            <p className="text-slate-300 max-w-md text-sm leading-relaxed">
               {t("description")}
             </p>
-            <div className="flex items-center space-x-4 pt-2">
+            <div className="flex items-center space-x-2 pt-2">
               <a
                 href="mailto:pranajayatech@gmail.com"
-                className="text-slate-400 hover:text-white hover:scale-110 transition-all duration-300"
-                aria-label="Email"
+                className="inline-flex items-center justify-center w-9 h-9 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 hover:scale-110 transition-all duration-300"
+                aria-label="Email Pranajaya Tech"
               >
-                <Mail className="h-5 w-5" />
+                <Mail className="h-5 w-5" aria-hidden="true" />
               </a>
               <a
                 href="https://youtube.com/@pranajayatech?si=C4fvlImcOrQWUbXX"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-slate-400 hover:text-red-500 hover:scale-110 transition-all duration-300"
-                aria-label="YouTube"
+                className="inline-flex items-center justify-center w-9 h-9 rounded-lg text-slate-300 hover:text-red-400 hover:bg-white/5 hover:scale-110 transition-all duration-300"
+                aria-label="Pranajaya Tech on YouTube"
               >
                 <YoutubeIcon className="h-5 w-5" />
               </a>
@@ -98,8 +100,8 @@ export function Footer() {
                 href="https://www.instagram.com/pranajayatech?igsi=MWk2MDk4dDQ3MGN1Zw=="
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-slate-400 hover:text-pink-500 hover:scale-110 transition-all duration-300"
-                aria-label="Instagram"
+                className="inline-flex items-center justify-center w-9 h-9 rounded-lg text-slate-300 hover:text-pink-400 hover:bg-white/5 hover:scale-110 transition-all duration-300"
+                aria-label="Pranajaya Tech on Instagram"
               >
                 <InstagramIcon className="h-5 w-5" />
               </a>
@@ -107,8 +109,8 @@ export function Footer() {
                 href="https://www.tiktok.com/@pranajayatech?_r=1&_t=ZS-995LJcQS1WH"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-slate-400 hover:text-white hover:scale-110 transition-all duration-300"
-                aria-label="TikTok"
+                className="inline-flex items-center justify-center w-9 h-9 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 hover:scale-110 transition-all duration-300"
+                aria-label="Pranajaya Tech on TikTok"
               >
                 <TikTokIcon className="h-5 w-5" />
               </a>
@@ -116,8 +118,8 @@ export function Footer() {
                 href="https://www.facebook.com/share/19BP7HnqXg/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-slate-400 hover:text-blue-500 hover:scale-110 transition-all duration-300"
-                aria-label="Facebook"
+                className="inline-flex items-center justify-center w-9 h-9 rounded-lg text-slate-300 hover:text-blue-400 hover:bg-white/5 hover:scale-110 transition-all duration-300"
+                aria-label="Pranajaya Tech on Facebook"
               >
                 <FacebookIcon className="h-5 w-5" />
               </a>
@@ -126,19 +128,19 @@ export function Footer() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-slate-500">
+          <p className="text-xs text-slate-300">
             &copy; {currentYear} PranajayaTech. {t("rights")}
           </p>
           <div className="flex gap-4">
             <Link
               href="/privacy"
-              className="text-xs text-slate-500 hover:text-white transition-colors"
+              className="py-1 text-xs text-slate-300 hover:text-white transition-colors"
             >
               {t("privacy")}
             </Link>
             <Link
               href="/terms"
-              className="text-xs text-slate-500 hover:text-white transition-colors"
+              className="py-1 text-xs text-slate-300 hover:text-white transition-colors"
             >
               {t("terms")}
             </Link>

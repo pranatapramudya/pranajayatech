@@ -117,14 +117,17 @@ export default function Portfolio() {
                 ></div>
 
                 {/* Browser Mockup Chrome Header */}
-                <div className="flex items-center justify-between px-4 sm:px-6 pt-3 pb-1 border-b border-white/5 bg-slate-950/40 text-[11px] text-slate-500 font-mono">
-                  <div className="flex items-center gap-1.5">
+                <div className="flex items-center justify-between px-4 sm:px-6 pt-3 pb-1 border-b border-white/10 bg-slate-950/60 text-[11px] text-slate-300 font-mono">
+                  <div className="flex items-center gap-1.5" aria-hidden="true">
                     <span className="w-2.5 h-2.5 rounded-full bg-red-500/60 border border-red-500/40"></span>
                     <span className="w-2.5 h-2.5 rounded-full bg-yellow-500/60 border border-yellow-500/40"></span>
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-500/60 border border-emerald-500/40"></span>
                   </div>
-                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-slate-800/80 text-[10px] text-slate-400">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-slate-800 text-[10px] text-slate-200">
+                    <span
+                      className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"
+                      aria-hidden="true"
+                    ></span>
                     Production Ready
                   </span>
                 </div>
@@ -132,19 +135,20 @@ export default function Portfolio() {
                 <CardHeader className="p-4 sm:p-6 pb-2 sm:pb-6">
                   <div
                     className={`h-10 w-10 sm:h-12 sm:w-12 rounded-lg ${project.iconBg} flex items-center justify-center mb-2 sm:mb-4 border`}
+                    aria-hidden="true"
                   >
                     {project.icon}
                   </div>
-                  <CardTitle className="text-lg sm:text-2xl">
+                  <CardTitle className="text-lg sm:text-2xl text-white">
                     {t(`${project.id}_title` as Parameters<typeof t>[0])}
                   </CardTitle>
-                  <CardDescription className="text-sm sm:text-base mt-1 sm:mt-2">
+                  <CardDescription className="text-sm sm:text-base mt-1 sm:mt-2 text-slate-300">
                     {t(`${project.id}_description` as Parameters<typeof t>[0])}
                   </CardDescription>
                 </CardHeader>
-                <CardContent className="flex-grow space-y-3 sm:space-y-4 text-xs sm:text-sm text-zinc-400 p-4 sm:p-6 pt-0 sm:pt-0">
-                  <div className="p-3 sm:p-4 rounded-md bg-zinc-900/50 border border-zinc-800/50">
-                    <p className="font-medium text-zinc-300">
+                <CardContent className="flex-grow space-y-3 sm:space-y-4 text-xs sm:text-sm text-zinc-300 p-4 sm:p-6 pt-0 sm:pt-0">
+                  <div className="p-3 sm:p-4 rounded-md bg-zinc-900/60 border border-zinc-800">
+                    <p className="font-medium text-zinc-100">
                       {
                         t(
                           `${project.id}_problem` as Parameters<typeof t>[0],
@@ -160,8 +164,8 @@ export default function Portfolio() {
                       }
                     </p>
                   </div>
-                  <div className="p-3 sm:p-4 rounded-md bg-zinc-900/50 border border-zinc-800/50">
-                    <p className="font-medium text-zinc-300">
+                  <div className="p-3 sm:p-4 rounded-md bg-zinc-900/60 border border-zinc-800">
+                    <p className="font-medium text-zinc-100">
                       {
                         t(
                           `${project.id}_arch` as Parameters<typeof t>[0],
@@ -177,7 +181,7 @@ export default function Portfolio() {
                       }
                     </p>
                   </div>
-                  <div className="p-3 sm:p-4 rounded-md bg-zinc-900/50 border border-zinc-800/50">
+                  <div className="p-3 sm:p-4 rounded-md bg-zinc-900/60 border border-zinc-800">
                     <p className={`font-medium ${project.accentText}`}>
                       {
                         t(
@@ -186,7 +190,7 @@ export default function Portfolio() {
                       }
                       :
                     </p>
-                    <p className="text-zinc-300 mt-1">
+                    <p className="text-zinc-200 mt-1">
                       {
                         t(
                           `${project.id}_results` as Parameters<typeof t>[0],
@@ -199,14 +203,17 @@ export default function Portfolio() {
                   <a
                     href={t(`${project.id}_link` as Parameters<typeof t>[0])}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                     className={
                       buttonVariants({ variant: "outline", size: "sm" }) +
-                      " w-full group text-xs sm:text-sm h-8 sm:h-10"
+                      " w-full group text-xs sm:text-sm h-9 sm:h-10 border-zinc-700 text-slate-100"
                     }
                   >
                     {t(`${project.id}_cta` as Parameters<typeof t>[0])}
-                    <ExternalLink className="ml-1 sm:ml-2 h-3 w-3 sm:h-4 sm:w-4 opacity-70 group-hover:opacity-100" />
+                    <ExternalLink
+                      className="ml-1 sm:ml-2 h-3 w-3 sm:h-4 sm:w-4 opacity-80 group-hover:opacity-100"
+                      aria-hidden="true"
+                    />
                   </a>
                 </CardFooter>
               </MotionCard>
@@ -215,15 +222,19 @@ export default function Portfolio() {
         </div>
 
         {totalPages > 1 && (
-          <div className="mt-12 flex justify-center items-center gap-2">
+          <nav
+            aria-label="Portfolio pagination"
+            className="mt-12 flex justify-center items-center gap-2"
+          >
             <Button
               variant="outline"
               size="icon"
+              aria-label="Previous portfolio page"
               onClick={() => setCurrentPage((prev) => Math.max(prev - 1, 1))}
               disabled={currentPage === 1}
-              className="rounded-full border-zinc-800 bg-zinc-900 hover:bg-zinc-800 hover:text-white disabled:opacity-50"
+              className="h-9 w-9 rounded-full border-zinc-700 bg-zinc-900 text-slate-200 hover:bg-zinc-800 hover:text-white disabled:opacity-50"
             >
-              <ChevronLeft className="h-4 w-4" />
+              <ChevronLeft className="h-4 w-4" aria-hidden="true" />
             </Button>
 
             <div className="flex items-center gap-1 mx-2">
@@ -234,11 +245,13 @@ export default function Portfolio() {
                     key={pageNum}
                     variant={currentPage === pageNum ? "default" : "ghost"}
                     size="icon"
+                    aria-label={`Go to portfolio page ${pageNum}`}
+                    aria-current={currentPage === pageNum ? "page" : undefined}
                     onClick={() => setCurrentPage(pageNum)}
                     className={`h-9 w-9 rounded-full ${
                       currentPage === pageNum
-                        ? "bg-primary text-primary-foreground"
-                        : "text-muted-foreground hover:text-foreground"
+                        ? "bg-primary text-primary-foreground font-semibold"
+                        : "text-slate-300 hover:text-white"
                     }`}
                   >
                     {pageNum}
@@ -250,15 +263,16 @@ export default function Portfolio() {
             <Button
               variant="outline"
               size="icon"
+              aria-label="Next portfolio page"
               onClick={() =>
                 setCurrentPage((prev) => Math.min(prev + 1, totalPages))
               }
               disabled={currentPage === totalPages}
-              className="rounded-full border-zinc-800 bg-zinc-900 hover:bg-zinc-800 hover:text-white disabled:opacity-50"
+              className="h-9 w-9 rounded-full border-zinc-700 bg-zinc-900 text-slate-200 hover:bg-zinc-800 hover:text-white disabled:opacity-50"
             >
-              <ChevronRight className="h-4 w-4" />
+              <ChevronRight className="h-4 w-4" aria-hidden="true" />
             </Button>
-          </div>
+          </nav>
         )}
       </div>
     </section>
